@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="معصرة عصيرة الشمالية الحديثة - عصر الزيتون وخدماته.">
+  <title>معصرة عصيرة الشمالية الحديثة | Asira Al-Shamaliya Modern Olive Mill</title>
+  <style>
+    :root{--green:#234b36;--green2:#315f43;--gold:#c6a45b;--cream:#f7f5ed;--ink:#203027;--muted:#68756c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--cream);color:var(--ink)}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(247,245,237,.94);backdrop-filter:blur(12px);border-bottom:1px solid #e7e2d4}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--green);font-size:17px}
+    .logo{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--green);font-size:22px;background:#fffdf7}
+    nav{display:flex;gap:24px;color:#46564b;font-size:14px}nav a:hover{color:var(--gold)}
+    .nav-actions{display:flex;align-items:center;gap:10px}.lang,.menu{border:1px solid #d9d2c1;background:#fffdf7;color:var(--green);border-radius:30px;padding:10px 15px;cursor:pointer;font-weight:700}
+    .hero{min-height:590px;display:grid;align-items:center;color:white;background:linear-gradient(90deg,rgba(14,39,26,.83),rgba(14,39,26,.45)),url('images/hero-olive-grove.jpg') center/cover no-repeat,linear-gradient(135deg,#234b36,#66834c)}
+    [dir="rtl"] .hero-copy{margin-right:auto}[dir="ltr"] .hero-copy{margin-left:auto}
+    .hero-copy{max-width:690px;padding:90px 0}.eyebrow{color:#e2c77f;font-weight:700;letter-spacing:1px;margin-bottom:18px}
+    h1{font-size:clamp(36px,5vw,62px);line-height:1.25;margin:0 0 20px}.hero p{font-size:18px;line-height:1.9;color:#f1f2eb;max-width:590px}
+    .btn{display:inline-block;background:var(--gold);color:#1f3427;padding:14px 25px;border-radius:30px;font-weight:800;margin-top:18px}
+    section{padding:82px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.section-head small{color:#9b7b39;font-weight:800}.section-head h2{font-size:34px;color:var(--green);margin:12px 0}.section-head p{color:var(--muted);line-height:1.9}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.photo-placeholder{min-height:360px;border-radius:24px;background:linear-gradient(135deg,#d9dfc9,#8ca17b);display:grid;place-items:center;color:#35553d;font-size:18px;font-weight:700;border:1px solid #d4d9c8;text-align:center;padding:25px}
+    .about h2{font-size:34px;color:var(--green);margin:0 0 18px}.about p{line-height:2;color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fffdf8;border:1px solid #e9e4d7;padding:28px;border-radius:18px;box-shadow:0 10px 30px #263d2910}.card .symbol{font-size:30px}.card h3{color:var(--green);margin:16px 0 10px}.card p{color:var(--muted);line-height:1.8;margin:0}
+    .gallery{background:#eeede3}.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.gallery-grid .photo-placeholder{min-height:220px;border-radius:16px}
+    .contact-wrap{background:var(--green);color:white;border-radius:26px;padding:42px;display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}.contact-wrap h2{font-size:32px;margin:0 0 12px}.contact-wrap p{color:#dce6dc;line-height:1.8}.contact-details{display:grid;gap:14px}.contact-details a,.contact-details span{background:#ffffff12;border:1px solid #ffffff25;border-radius:12px;padding:14px}
+    footer{padding:26px 0;text-align:center;color:#7b867d;font-size:13px}
+    .menu{display:none}
+    @media(max-width:800px){nav{display:none;position:absolute;top:78px;left:0;right:0;background:var(--cream);padding:20px;flex-direction:column;border-bottom:1px solid #e7e2d4}nav.open{display:flex}.menu{display:block}.brand{font-size:14px}.hero{min-height:520px}.hero-copy{padding:70px 0}.about,.contact-wrap{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr}section{padding:62px 0}}
+    @media(max-width:480px){.brand span:last-child{max-width:155px}.gallery-grid{grid-template-columns:1fr}.contact-wrap{padding:28px}.section-head h2,.about h2{font-size:28px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home"><span class="logo">🌿</span><span data-ar="معصرة عصيرة الشمالية الحديثة" data-en="Asira Al-Shamaliya Modern Olive Mill">معصرة عصيرة الشمالية الحديثة</span></a>
+    <nav id="nav"><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a href="#about" data-ar="من نحن" data-en="About">من نحن</a><a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a><a href="#gallery" data-ar="معرض الصور" data-en="Gallery">معرض الصور</a><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></nav>
+    <div class="nav-actions"><button class="lang" id="langBtn" type="button">English</button><button class="menu" id="menuBtn" type="button" aria-label="Menu">☰</button></div>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home"><div class="container"><div class="hero-copy">
+    <div class="eyebrow" data-ar="أصالة الأرض • جودة العصر" data-en="Rooted in the land • Quality in every press">أصالة الأرض • جودة العصر</div>
+    <h1 data-ar="معصرة عصيرة الشمالية الحديثة" data-en="Asira Al-Shamaliya Modern Olive Mill">معصرة عصيرة الشمالية الحديثة</h1>
+    <p data-ar="نرحّب بكم في موقعنا. تعرّفوا على المعصرة وخدماتها، واكتشفوا شغفنا بزيت الزيتون وجودة العمل." data-en="Welcome to our website. Learn about our mill and services, and discover our commitment to olive oil and quality workmanship.">نرحّب بكم في موقعنا. تعرّفوا على المعصرة وخدماتها، واكتشفوا شغفنا بزيت الزيتون وجودة العمل.</p>
+    <a class="btn" href="#about" data-ar="اكتشف المعصرة" data-en="Discover the Mill">اكتشف المعصرة</a>
+  </div></div></section>
+  <section id="about"><div class="container about">
+    <div class="photo-placeholder" data-ar="مكان صورة المعصرة — أضف صورتك داخل مجلد images" data-en="Mill photo placeholder — add your image inside the images folder">مكان صورة المعصرة — أضف صورتك داخل مجلد images</div>
+    <div><small style="color:#9b7b39;font-weight:800" data-ar="من نحن" data-en="ABOUT US">من نحن</small><h2 data-ar="حكاية زيتون وأرض" data-en="A story of olives and land">حكاية زيتون وأرض</h2>
+      <p data-ar="معصرة عصيرة الشمالية الحديثة، وجهتكم لعصر الزيتون. نؤمن بقيمة شجرة الزيتون وبأهمية العناية بكل مرحلة من مراحل العمل." data-en="Asira Al-Shamaliya Modern Olive Mill is your destination for olive pressing. We value the olive tree and the care that goes into every stage of the process.">معصرة عصيرة الشمالية الحديثة، وجهتكم لعصر الزيتون. نؤمن بقيمة شجرة الزيتون وبأهمية العناية بكل مرحلة من مراحل العمل.</p>
+      <p data-ar="يمكنكم تعديل هذا النص لاحقاً وإضافة نبذة المعصرة وتاريخ تأسيسها وخبرتها." data-en="You can update this text later with the mill's story, founding date, and experience.">يمكنكم تعديل هذا النص لاحقاً وإضافة نبذة المعصرة وتاريخ تأسيسها وخبرتها.</p>
+    </div>
+  </div></section>
+  <section id="services" style="background:#fffdf8"><div class="container">
+    <div class="section-head"><small data-ar="ماذا نقدم" data-en="WHAT WE OFFER">ماذا نقدم</small><h2 data-ar="خدمات المعصرة" data-en="Our Services">خدمات المعصرة</h2><p data-ar="يمكن تخصيص هذا القسم لإظهار الخدمات الفعلية التي تقدمها المعصرة." data-en="This section can be customized to show the exact services offered by the mill.">يمكن تخصيص هذا القسم لإظهار الخدمات الفعلية التي تقدمها المعصرة.</p></div>
+    <div class="cards">
+      <article class="card"><div class="symbol">🫒</div><h3 data-ar="عصر الزيتون" data-en="Olive Pressing">عصر الزيتون</h3><p data-ar="خدمة عصر الزيتون خلال الموسم." data-en="Olive pressing service during the season.">خدمة عصر الزيتون خلال الموسم.</p></article>
+      <article class="card"><div class="symbol">⚙️</div><h3 data-ar="مراحل الإنتاج" data-en="Production Process">مراحل الإنتاج</h3><p data-ar="تعرفوا على مراحل العمل من استقبال الثمار وحتى استخراج الزيت." data-en="Learn about the process, from receiving the olives to extracting the oil.">تعرفوا على مراحل العمل من استقبال الثمار وحتى استخراج الزيت.</p></article>
+      <article class="card"><div class="symbol">🌱</div><h3 data-ar="العناية بالجودة" data-en="Quality Care">العناية بالجودة</h3><p data-ar="الاهتمام بالنظافة وجودة العمل في مختلف مراحل العصر." data-en="Care and attention to cleanliness and quality throughout the pressing process.">الاهتمام بالنظافة وجودة العمل في مختلف مراحل العصر.</p></article>
+    </div>
+  </div></section>
+  <section class="gallery" id="gallery"><div class="container"><div class="section-head"><small data-ar="من داخل المعصرة" data-en="INSIDE THE MILL">من داخل المعصرة</small><h2 data-ar="معرض الصور" data-en="Photo Gallery">معرض الصور</h2><p data-ar="أضف صور المكان والمعدات ومراحل عصر الزيتون هنا." data-en="Add photos of the mill, equipment, and olive pressing process here.">أضف صور المكان والمعدات ومراحل عصر الزيتون هنا.</p></div>
+    <div class="gallery-grid"><div class="photo-placeholder" data-ar="صورة ١" data-en="Photo 1">صورة ١</div><div class="photo-placeholder" data-ar="صورة ٢" data-en="Photo 2">صورة ٢</div><div class="photo-placeholder" data-ar="صورة ٣" data-en="Photo 3">صورة ٣</div></div>
+  </div></section>
+  <section id="contact"><div class="container"><div class="contact-wrap">
+    <div><small style="color:#e2c77f;font-weight:800" data-ar="نحن هنا لخدمتكم" data-en="WE ARE HERE TO HELP">نحن هنا لخدمتكم</small><h2 data-ar="تواصلوا معنا" data-en="Get in Touch">تواصلوا معنا</h2><p data-ar="يسعدنا استقبال استفساراتكم. أضيفوا رقم الهاتف والعنوان وروابط التواصل الخاصة بالمعصرة." data-en="We welcome your questions. Add the mill's phone number, address, and social media links.">يسعدنا استقبال استفساراتكم. أضيفوا رقم الهاتف والعنوان وروابط التواصل الخاصة بالمعصرة.</p></div>
+    <div class="contact-details"><span data-ar="📍 عصيرة الشمالية، فلسطين — أضف العنوان التفصيلي" data-en="📍 Asira Al-Shamaliya, Palestine — add the full address">📍 عصيرة الشمالية، فلسطين — أضف العنوان التفصيلي</span><a href="tel:+970000000000" data-ar="☎️ أضف رقم الهاتف" data-en="☎️ Add phone number">☎️ أضف رقم الهاتف</a><a href="#" data-ar="💬 أضف رابط واتساب" data-en="💬 Add WhatsApp link">💬 أضف رابط واتساب</a></div>
+  </div></div></section>
+</main>
+<footer><div class="container">© <span id="year"></span> <span data-ar="معصرة عصيرة الشمالية الحديثة. جميع الحقوق محفوظة." data-en="Asira Al-Shamaliya Modern Olive Mill. All rights reserved.">معصرة عصيرة الشمالية الحديثة. جميع الحقوق محفوظة.</span></div></footer>
+<script>
+  let language = 'ar';
+  const langBtn = document.getElementById('langBtn');
+  function setLanguage(next) {
+    language = next;
+    document.documentElement.lang = next;
+    document.documentElement.dir = next === 'ar' ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-ar][data-en]').forEach(el => {
+      el.textContent = el.dataset[next];
+    });
+    langBtn.textContent = next === 'ar' ? 'English' : 'العربية';
+  }
+  langBtn.addEventListener('click', () => setLanguage(language === 'ar' ? 'en' : 'ar'));
+  document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('nav').classList.toggle('open'));
+  document.querySelectorAll('#nav a').forEach(a => a.addEventListener('click', () => document.getElementById('nav').classList.remove('open')));
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
